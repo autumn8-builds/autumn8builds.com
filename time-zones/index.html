@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time Zone Globe: See the Time in Every U.S. Zone | Autumn8 Builds</title>
+<meta name="description" content="A free time zone tool. Pick a zone and a time, like 6 AM Eastern, and see what time it is across every U.S. time zone and major world cities, on a map shaded by daylight and a spinning globe. Daylight saving included.">
+<link rel="canonical" href="https://autumn8builds.com/time-zones/">
+<link rel="icon" href="../logo.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(../fonts/inter.woff2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-weight:800;font-display:swap;src:url(../fonts/inter-tight.woff2) format("woff2")}
+:root{--blue:#003B6F;--deep:#00294f;--card:#00335f;--cyan:#00FFFF;--ink:#FBFCFD;--mute:#b5c8dc;--line:rgba(251,252,253,.14)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{color-scheme:dark;background:var(--blue);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big,.tm b{font-weight:800;font-family:"Inter Tight",Inter,system-ui,sans-serif}
+header,main,footer{max-width:1240px;margin:0 auto;padding-left:max(16px,4vw);padding-right:max(16px,4vw)}
+header{padding-top:20px;padding-bottom:6px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.mark{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;min-height:44px}.mark:hover{color:var(--cyan)}
+.mark svg{width:26px;height:26px}
+h1{font-size:clamp(32px,6vw,48px);line-height:1.05;margin:4px 0 0;width:100%;font-weight:700}
+.lede{margin:6px 0 0;color:var(--mute);max-width:60ch}
+main{display:grid;gap:20px;padding-top:14px;padding-bottom:28px;grid-template-areas:"ctrl" "pic" "list"}
+@media(min-width:900px){main{grid-template-columns:minmax(0,410px) minmax(0,1fr);grid-template-areas:"ctrl pic" "list pic";align-items:start}#picbox{position:sticky;top:12px}}
+#ctrl{grid-area:ctrl}#picbox{grid-area:pic}#listbox{grid-area:list}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.read{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 10px}
+.big{font-size:clamp(44px,11vw,60px);font-weight:700;line-height:1;color:var(--cyan);letter-spacing:-.01em}
+.in{color:var(--mute);font-size:18px}
+select,input[type=date]{font:inherit;font-size:16px;color:var(--ink);background:var(--deep);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 10px}
+select{font-weight:600;max-width:100%}
+input[type=date]{color-scheme:dark}
+.row2{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:10px}
+.chk{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--mute);cursor:pointer}
+.chk input{width:20px;height:20px;accent-color:var(--cyan)}
+#slider{width:100%;margin:18px 0 2px;accent-color:var(--cyan);height:44px;cursor:pointer}
+.ticks{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);padding:0 2px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+button{font:inherit;color:var(--ink);background:var(--deep);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
+button:hover{border-color:rgba(0,255,255,.5)}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.note{margin:10px 0 0;font-size:14px;color:#ffe27a}
+.tabs{display:flex;gap:6px;margin-bottom:10px}
+.tabs button{flex:1;font-weight:600}
+.tabs button[aria-selected=true]{background:var(--cyan);color:#002244;border-color:var(--cyan)}
+figure{margin:0}
+#map{display:block;width:100%;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#map text{paint-order:stroke;stroke:#021a33;stroke-width:4px;stroke-linejoin:round;pointer-events:none}
+#map .st{cursor:pointer}
+figcaption{font-size:14px;color:var(--mute);margin-top:8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+figcaption button{min-height:36px;font-size:14px}
+h2{font-size:22px;margin:0 0 2px}
+.hint{margin:0 0 10px;color:var(--mute);font-size:14px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.z{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;text-align:left;padding:10px 12px;border-radius:12px;min-height:64px}
+.z.base{border-color:var(--cyan);box-shadow:inset 0 0 0 1px var(--cyan)}
+.nm{font-weight:600}.nm small,.tm small{display:block;font-weight:400;font-size:13px;color:var(--mute)}
+.tm{text-align:right}.tm b{font-size:22px;font-weight:700}
+.tm b.diffday{color:#ffe27a}
+.bar{grid-column:1/-1;position:relative;height:8px;border-radius:4px;margin-top:4px}
+.bar i{position:absolute;top:-4px;width:4px;height:16px;border-radius:2px;background:var(--cyan);transform:translateX(-2px)}
+footer{padding-bottom:32px;font-size:14px;color:var(--mute)}
+footer p{margin:4px 0;max-width:80ch}footer a{color:var(--cyan)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="mark" href="../" aria-label="Autumn8 Builds home"><svg viewBox="0 0 26 26" aria-hidden="true"><polygon points="13,1 24,7 24,19 13,25 2,19 2,7" fill="none" stroke="#00FFFF" stroke-width="2"/><text x="13" y="17" text-anchor="middle" font-size="10" font-weight="700" fill="#00FFFF" font-family="Inter Tight,Inter,sans-serif">A8</text></svg>Autumn8 Builds · free tool</a>
+  <h1>Time zone globe</h1>
+  <p class="lede">Set a time in one zone and watch every other zone follow along.</p>
+</header>
+<main>
+  <section id="ctrl" class="card" aria-label="Pick a time">
+    <div class="read">
+      <span class="big" id="bigtime" aria-live="polite">6:00 AM</span>
+      <span class="in">in</span>
+      <select id="zone" aria-label="Starting zone"></select>
+    </div>
+    <div class="row2">
+      <input type="date" id="date" aria-label="Date">
+      <label class="chk"><input type="checkbox" id="h24"> 24-hour clock</label>
+    </div>
+    <input type="range" id="slider" min="0" max="1425" step="15" value="360" aria-label="Time of day in the starting zone">
+    <div class="ticks" aria-hidden="true"><span>12 AM</span><span>6 AM</span><span>Noon</span><span>6 PM</span><span>12 AM</span></div>
+    <div class="btns">
+      <button id="minus">−1 hr</button><button id="plus">+1 hr</button>
+      <button id="am6">6 AM</button><button id="pm6">6 PM</button><button id="now">Now</button>
+    </div>
+    <p class="note" id="gap" hidden></p>
+  </section>
+  <section id="picbox">
+    <div class="tabs" role="tablist">
+      <button id="vus" role="tab" aria-selected="true">U.S. map</button>
+      <button id="vglobe" role="tab" aria-selected="false">Globe</button>
+    </div>
+    <figure>
+      <svg id="map" role="img" aria-label="Map of time zones"></svg>
+      <figcaption><span id="cap"></span><button id="recenter" hidden>Recenter</button></figcaption>
+    </figure>
+  </section>
+  <section id="listbox" class="card">
+    <h2>Across the zones</h2>
+    <p class="hint">West to east. Tap a row to see the same moment from that zone.</p>
+    <ol id="list"></ol>
+  </section>
+</main>
+<footer>
+  <p>Times come from your browser's own time zone data, so daylight saving follows the date you pick. Day and night shading uses the sun's position at that moment.</p>
+  <p>Map shapes: Natural Earth and the U.S. Census Bureau. Drawn with <a href="d3-LICENSE.txt">D3</a>. This page remembers your last settings in your own browser only; it uses no cookies and no tracking.</p>
+  <p><a href="../">More from Autumn8 Builds</a> · © 2027 Autumn8Builds LLC</p>
+</footer>
+<script src="d3.v5.min.js"></script>
+<script src="geo.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
