@@ -247,7 +247,7 @@ function drawGlobe(m) {
   const utcMin = ((m.ms / 60000) % 1440 + 1440) % 1440;
   for (let k = -12; k < 12; k++) {
     const ll = [k * 15, labLat];
-    if (d3.geoDistance(ll, center) > 1.25) continue;
+    if (d3.geoDistance(ll, center) > 1.0) continue;
     const xy = proj(ll), mm = ((utcMin + k * 60) % 1440 + 1440) % 1440;
     const isB = ((k - baseBand) % 24 + 24) % 24 === 0;
     boxes.push([xy[0] - 16, xy[1] - 13, xy[0] + 16, xy[1] + 3]);
@@ -263,10 +263,10 @@ function drawGlobe(m) {
     const [x, y] = proj(ll), isB = z.id === S.zone;
     out += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${isB ? 5 : 3.5}" fill="${isB ? '#00FFFF' : '#FBFCFD'}" stroke="#021a33" stroke-width="1.5"/>`;
     const t = shortTime(parts(z.tz, m.ms)), label = `${z.name} ${t}`;
-    const w = label.length * 7 + 6, bx = [x - w / 2, y + 6, x + w / 2, y + 24];
+    const w = label.length * 7 + 6, lx = Math.max(w / 2 + 2, Math.min(W - w / 2 - 2, x)), bx = [lx - w / 2, y + 6, lx + w / 2, y + 24];
     if (boxes.some(b => bx[0] < b[2] && bx[2] > b[0] && bx[1] < b[3] && bx[3] > b[1])) continue;
     boxes.push(bx);
-    out += `<text x="${x.toFixed(1)}" y="${(y + 19).toFixed(1)}" text-anchor="middle" font-size="12.5" font-weight="${isB ? 700 : 500}" fill="${isB ? '#00FFFF' : '#FBFCFD'}">${esc(z.name)} <tspan font-weight="700">${esc(t)}</tspan></text>`;
+    out += `<text x="${lx.toFixed(1)}" y="${(y + 19).toFixed(1)}" text-anchor="middle" font-size="12.5" font-weight="${isB ? 700 : 500}" fill="${isB ? '#00FFFF' : '#FBFCFD'}">${esc(z.name)} <tspan font-weight="700">${esc(t)}</tspan></text>`;
   }
   svg.innerHTML = out;
   $('cap').textContent = 'Drag to spin. The dark side is night. Stripes show standard time every 15°, and dots show real clocks, daylight saving included.';
