@@ -22,7 +22,7 @@
     var vw = document.documentElement.clientWidth;
     var left = Math.min(Math.max(12, r.left - 16), vw - w - 12);
     pop.style.left = (left - base.left) + "px";
-    pop.style.top = (r.bottom + 8 - base.top) + "px";
+    pop.style.top = (r.bottom + 10 - base.top) + "px"; // the circle ends about 2px below the text line
   }
 
   function open(btn) {
