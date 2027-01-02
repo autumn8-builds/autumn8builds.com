@@ -129,7 +129,7 @@ footer a{{color:var(--cyan)}}
     <a class="brand" href="../" aria-label="Autumn8 Builds home">{brand_svg}Autumn8 Builds</a>
     <nav aria-label="Main">
       <a href="../#tools">Tools</a>
-      <a href="../#free">Free tools</a>
+      <a href="../#free">Free tool</a>
       <a href="../#digest">Digest</a>
       <a href="../#guides">Guides</a>
       <a href="./" aria-current="page">Glossary</a>

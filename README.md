@@ -2,7 +2,7 @@
 
 The Autumn8 Builds company website, served by GitHub Pages.
 
-- `index.html` is the home page. Every page shares the same main menu (Tools, Free tools, Digest, Guides, Glossary, About, Contact); keep them in step when one changes, and the glossary's menu lives in `tools/build_glossary.py`.
+- `index.html` is the home page. Every page shares the same main menu (Tools, Free tool, Digest, Guides, Glossary, About, Contact); keep them in step when one changes, and the glossary's menu lives in `tools/build_glossary.py`.
 - `glossary/` is the government contracting glossary.
   - `glossary/terms.json` is the one place to edit a term: its short definition (used by the (?) help buttons), longer explanation, example and source links.
   - After editing it, run `python3 tools/build_glossary.py` to rebuild `glossary/index.html` and `glossary/help-terms.js`.
