@@ -133,6 +133,7 @@ footer a{{color:var(--cyan)}}
       <a href="../#digest">Digest</a>
       <a href="../#guides">Guides</a>
       <a href="./" aria-current="page">Glossary</a>
+      <a href="../#about">About</a>
       <a href="../#contact">Contact</a>
     </nav>
   </div>
@@ -163,7 +164,7 @@ footer a{{color:var(--cyan)}}
 
 <footer>
   <div class="wrap">
-    <span>© 2027 Autumn8Builds LLC, an independent software company, not a government agency. <a href="../">More from Autumn8 Builds</a></span>
+    <span>© 2027 Autumn8Builds LLC, an independent software company, not a government agency. <a href="../">More from Autumn8 Builds</a> · <a href="../privacy/">Privacy</a></span>
     <span>Definitions last checked {DATA["checked"]}. This page uses no cookies, no tracking and no forms.</span>
   </div>
 </footer>
