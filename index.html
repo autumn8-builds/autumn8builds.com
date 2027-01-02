@@ -81,6 +81,8 @@ footer a{color:var(--cyan)}
 .sheet td:nth-child(2){font-variant-numeric:tabular-nums;white-space:nowrap}
 .sheet td:nth-child(3){white-space:nowrap}
 .sheet-note{margin:10px 0 0;font-size:14.5px;color:var(--soft)}
+.sheet td.warn{color:#8A4B00;font-weight:600}
+.sheet td a{font-weight:600}
 .about{background:var(--panel)}
 .about .wrap{max-width:860px}
 .about p{color:var(--soft);font-size:17px;margin:0 0 14px}
@@ -134,12 +136,13 @@ footer a{color:var(--cyan)}
         <table>
           <thead><tr><th>Work</th><th>Notice ID</th><th>Due (Central)</th><th>Set-aside</th><th>Office</th><th>State</th></tr></thead>
           <tbody>
-            <tr><td>Janitorial, Superior National Forest, Gunflint and Duluth</td><td>12444627Q0015</td><td>Jan 11, 5 PM</td><td>None listed</td><td>Forest Service</td><td>MN</td></tr>
+            <tr><td>Janitorial, Superior National Forest, Gunflint and Duluth</td><td><a href="https://sam.gov/opp/7403eb8dcfa74127897cca89139d0530/view">12444627Q0015</a></td><td>Jan 11, 5 PM</td><td class="warn">Conflicting, check the solicitation</td><td>Forest Service</td><td>MN</td></tr>
             <tr><td>Janitorial, Army recruiting centers</td><td>W912WJ27QA018</td><td>Jan 25, 1 PM</td><td>Small business</td><td>Army Corps, New England</td><td>NH, VT</td></tr>
             <tr><td>Cleaning services, Council Grove Lake</td><td>W912BV27QA032</td><td>Jan 29, 1 PM</td><td>Not listed yet</td><td>Army Corps, Tulsa</td><td>KS</td></tr>
           </tbody>
         </table>
       </div>
+      <p class="sheet-note">The first row shows why it pays to read each solicitation: its SAM.gov notice says no set-aside, but the Forest Service's bid papers say it's for small businesses.</p>
       <p class="sheet-note">Each row also has the link to the notice, the contracting contacts, attachments and the industry and product codes. You download it as a spreadsheet (CSV or Excel).</p>
     </figure>
     <p style="margin-top:28px"><a href="https://apify.com/autumn8-builds">All Autumn8 Builds tools on the Apify Store</a></p>
