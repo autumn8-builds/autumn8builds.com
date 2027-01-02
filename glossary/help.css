@@ -1,0 +1,13 @@
+/* (?) help buttons: tap or press to see a short definition from the glossary. */
+.tip{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin:0 2px 0 4px;padding:0;border:1.5px solid var(--blue,#003B6F);border-radius:50%;background:transparent;color:var(--blue,#003B6F);font:700 13px/1 Inter,system-ui,sans-serif;text-decoration:none;vertical-align:2px;cursor:pointer;position:relative}
+.tip::after{content:"";position:absolute;inset:-11px}
+.tip:hover,.tip[aria-expanded=true]{background:var(--blue,#003B6F);color:var(--cyan,#00FFFF)}
+.tip:focus-visible{outline:3px solid var(--cyan,#00FFFF);outline-offset:2px}
+.tip-pop{position:absolute;z-index:20;width:min(320px,calc(100vw - 24px));background:var(--white,#FBFCFD);color:var(--ink,#0B1F33);border:2px solid var(--blue,#003B6F);border-radius:12px;box-shadow:0 10px 30px rgba(0,38,74,.22);padding:14px 16px 12px;font-size:15px;line-height:1.5}
+.tip-pop[hidden]{display:none}
+.tip-pop h4{margin:0 30px 4px 0;font:800 17px/1.25 "Inter Tight",Inter,sans-serif}
+.tip-pop p{margin:0 0 8px}
+.tip-pop a{font-weight:600;color:var(--blue,#003B6F)}
+.tip-pop .tip-x{position:absolute;top:6px;right:6px;width:32px;height:32px;border:0;border-radius:8px;background:transparent;color:var(--soft,#4A5D70);font-size:20px;line-height:1;cursor:pointer}
+.tip-pop .tip-x:hover{background:var(--panel,#EEF3F8)}
+.tip-pop .tip-x:focus-visible{outline:3px solid var(--cyan,#00FFFF)}

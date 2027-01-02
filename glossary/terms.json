@@ -1,0 +1,567 @@
+{
+  "name": "Autumn8 Builds government contracting glossary",
+  "checked": "January 2, 2027",
+  "note": "Edit this file, then run: python3 tools/build_glossary.py",
+  "groups": [
+    {
+      "id": "register",
+      "title": "Getting registered",
+      "terms": [
+        {
+          "id": "sam-gov",
+          "term": "SAM.gov",
+          "alt_name": null,
+          "short": "The official federal site where you register your business and find federal bids. Registering is free.",
+          "long": "The federal government's official website for doing business with it. You need an active registration when you submit a bid or quote, not only before you win, and agencies post the work they want done there.",
+          "example": "Registering and renewing are free. If a website asks you to pay to register, it isn't the government. Our <a href=\"https://medium.com/@autumn8.builds/how-to-register-your-cleaning-company-on-sam-gov-for-free-0273a07add8a\">free SAM.gov registration guide</a> walks through it.",
+          "sources": [
+            {
+              "name": "SAM.gov registration FAQ",
+              "url": "https://sam.gov/node/119"
+            },
+            {
+              "name": "FAR Part 4, SAM registration (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-4"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "uei",
+          "term": "UEI (Unique Entity ID)",
+          "alt_name": "Unique Entity ID",
+          "short": "The free 12-character ID SAM.gov gives your business. It replaced the DUNS number in 2022.",
+          "long": "The 12-character ID, made of letters and numbers, that SAM.gov gives your business. It replaced the old DUNS number on April 4, 2022. It's free, and you can get one without finishing a full registration.",
+          "example": null,
+          "sources": [
+            {
+              "name": "SAM.gov: DUNS to UEI",
+              "url": "https://sam.gov/content/duns-uei"
+            },
+            {
+              "name": "GSA Unique Entity ID FAQ",
+              "url": "https://www.gsa.gov/system/files/To_Publish_-_FAQs_from_Unique_Entity_ID_Forum.pdf"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "cage-code",
+          "term": "CAGE code",
+          "alt_name": null,
+          "short": "A code that identifies one business location, created during SAM.gov registration.",
+          "long": "A code that identifies one business location for the government. For a U.S. business it's created as part of SAM.gov registration, so you don't apply for it separately.",
+          "example": null,
+          "sources": [
+            {
+              "name": "Defense Logistics Agency: CAGE code",
+              "url": "https://www.dla.mil/Working-With-DLA/Applications/Details/Article/2920893/cage-code-commercial-and-government-entity-code/"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "naics",
+          "term": "NAICS code",
+          "alt_name": null,
+          "short": "A six-digit industry code. 561720 is janitorial, 561730 is landscaping.",
+          "long": "A six-digit number for an industry. Agencies tag each bid with one, and the SBA uses it to decide whether your business counts as small for that bid.",
+          "example": "561720 is Janitorial Services (cleaning building interiors and windows). 561730 is Landscaping Services.",
+          "sources": [
+            {
+              "name": "U.S. Census Bureau NAICS search",
+              "url": "https://census.gov/naics/?details=56&input=56&year=2022"
+            },
+            {
+              "name": "Census Bureau NAICS Sector 56 definitions",
+              "url": "https://www.census.gov/naics/resources/archives/sect56.html"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "psc",
+          "term": "PSC (Product and Service Code)",
+          "alt_name": "Product and Service Code",
+          "short": "A code for what the government is buying, such as S201 for janitorial or S208 for landscaping.",
+          "long": "A code for what the government is buying, separate from the industry code. Searching by PSC as well as NAICS can catch bids that were tagged with a code you didn't expect.",
+          "example": "S201 covers custodial and janitorial services, and S208 covers landscaping and groundskeeping.",
+          "sources": [
+            {
+              "name": "Product and Service Code Manual (acquisition.gov)",
+              "url": "https://www.acquisition.gov/psc-manual"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "size-standard",
+          "term": "Size standard",
+          "alt_name": null,
+          "short": "The SBA's limit, set for each NAICS code, on how big a business can be and still count as small.",
+          "long": "The limit the SBA sets for each NAICS code to decide whether a business is small, usually based on average yearly revenue or number of employees. A business can be small under one code and not under another.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR Part 2 definitions (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-2"
+            },
+            {
+              "name": "SBA size standards rules (13 CFR part 121)",
+              "url": "https://www.ecfr.gov/current/title-13/chapter-I/part-121/subpart-A"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "capability-statement",
+          "term": "Capability statement",
+          "alt_name": null,
+          "short": "A one-page summary of your company, codes and past work for government buyers.",
+          "long": "A one-page summary of your company for government buyers: what you do, your NAICS codes, your UEI and CAGE code, any certifications, clients you've worked for, and how to reach you.",
+          "example": "Keep it to one page, front and back. Send it when you answer a sources sought notice or meet a buyer.",
+          "sources": [
+            {
+              "name": "HHS: Write a capability statement",
+              "url": "https://www.hhs.gov/grants-contracts/contracts/get-ready-to-do-business/write-a-capability-statement/"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "apex-accelerator",
+          "term": "APEX Accelerator",
+          "alt_name": null,
+          "short": "Free local help with government contracting, from SAM.gov registration to finding bids.",
+          "long": "Free local help with government contracting, funded through the Department of Defense. Counselors can help you register on SAM.gov, pick NAICS codes, find federal, state and local bids, and read a solicitation. They used to be called PTACs (Procurement Technical Assistance Centers).",
+          "example": null,
+          "sources": [
+            {
+              "name": "SBIR.gov: state service providers",
+              "url": "https://www.sbir.gov/tutorials/state-service-providers/tutorial-2"
+            },
+            {
+              "name": "DoD Office of Small Business Programs: APEX Accelerators",
+              "url": "https://business.defense.gov/Engage/News/Article/4354154/apex-accelerators-release-program-impact-data-highlighting-strategic-progress/"
+            }
+          ],
+          "official_definition": true
+        }
+      ]
+    },
+    {
+      "id": "bids",
+      "title": "Finding and reading bids",
+      "terms": [
+        {
+          "id": "solicitation",
+          "term": "Solicitation",
+          "alt_name": null,
+          "short": "The government's request for bids, quotes or proposals, with the work, due date and terms.",
+          "long": "The government's request for businesses to send bids, quotes or proposals. It holds the work to be done, the due date, how the winner will be picked and the contract terms.",
+          "example": "Read the whole thing, including attachments and amendments, before you price the work.",
+          "sources": [
+            {
+              "name": "FAR Part 2 definitions (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-2"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "rfp",
+          "term": "RFP (Request for Proposals)",
+          "alt_name": "Request for Proposals",
+          "short": "A solicitation where the agency can negotiate and weigh more than price.",
+          "long": "A solicitation where the agency can negotiate and weigh more than price, such as your plan for the work and your past performance.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR Part 2 definitions (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-2"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "rfq",
+          "term": "RFQ (Request for Quotations)",
+          "alt_name": "Request for Quotations",
+          "short": "A request for price quotes, common on smaller purchases.",
+          "long": "A request for price quotes, common on smaller purchases. A quote isn't a binding offer on its own. The agency places an order, and the deal is set once you accept it.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR Part 2 definitions (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-2"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "ifb",
+          "term": "IFB (Invitation for Bids)",
+          "alt_name": "Invitation for Bids",
+          "short": "Sealed bidding: the lowest-priced bid that meets every requirement wins.",
+          "long": "Sealed bidding. Bids are opened at a set time, and the award goes to the lowest-priced bid that meets every requirement, from a bidder able to do the work.",
+          "example": "A missed signature or a blank form can make a bid \"nonresponsive\", which knocks it out even if the price was lowest.",
+          "sources": [
+            {
+              "name": "FAR Part 2 definitions (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-2"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "sources-sought",
+          "term": "Sources sought",
+          "alt_name": null,
+          "short": "An agency asking which businesses could do the work, before it writes the bid.",
+          "long": "A notice where an agency asks which businesses could do the work, before it writes the bid. It isn't a bid and no one wins from it, but answering shows small businesses are out there, which can lead the agency to set the work aside.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR Part 5, publicizing contract actions",
+              "url": "https://www.acquisition.gov/far/part-5"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "set-aside",
+          "term": "Set-aside",
+          "alt_name": null,
+          "short": "A bid only certain businesses can compete for, such as small businesses.",
+          "long": "A bid that only certain businesses can compete for, such as small businesses or firms in one of the SBA's programs. An agency generally sets work aside for small businesses when it expects at least two of them to bid at a fair price.",
+          "example": null,
+          "sources": [
+            {
+              "name": "SBA: set-aside procurement",
+              "url": "https://www.sba.gov/partners/contracting-officials/small-business-procurement/set-aside-procurement"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "thresholds",
+          "term": "Micro-purchase and simplified acquisition thresholds",
+          "alt_name": "Simplified acquisition threshold",
+          "short": "Dollar limits that make buying simpler. Most contracts from $15,000 to $350,000 go to small businesses.",
+          "long": "Dollar limits that change the rules. Purchases up to the micro-purchase threshold need very little paperwork. That threshold is $15,000 for most buys, but only $2,500 for services covered by the Service Contract Act, which includes most cleaning and grounds work, and $2,000 for construction. Contracts above it, up to the simplified acquisition threshold of $350,000, use simpler steps and are set aside for small businesses unless the agency doesn't expect small businesses to compete.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR Part 2 definitions (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-2"
+            },
+            {
+              "name": "SBA: set-aside procurement",
+              "url": "https://www.sba.gov/partners/contracting-officials/small-business-procurement/set-aside-procurement"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "award-notice",
+          "term": "Award notice",
+          "alt_name": null,
+          "short": "The public notice naming who won a contract.",
+          "long": "The public notice that a contract was awarded, naming the winner. Reading award notices for your area shows who wins this kind of work, and often at what price.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR Part 5, synopses of contract awards",
+              "url": "https://www.acquisition.gov/far/part-5"
+            }
+          ],
+          "official_definition": true
+        }
+      ]
+    },
+    {
+      "id": "programs",
+      "title": "Small business programs",
+      "terms": [
+        {
+          "id": "8a",
+          "term": "8(a) Business Development program",
+          "alt_name": null,
+          "short": "An SBA program giving disadvantaged small businesses access to set-aside and sole-source contracts.",
+          "long": "An SBA program for small businesses owned by socially and economically disadvantaged people. Certified firms can win set-aside and sole-source contracts for up to nine years. A business normally needs two full years in its main line of work to apply, though the SBA can waive that when the owners meet five conditions, such as management experience, enough money to operate and a record of good work.",
+          "example": "The SBA proposed changes in June 2026 to how it judges social disadvantage, so check the SBA's current rules before you apply.",
+          "sources": [
+            {
+              "name": "SBA: 8(a) Business Development program",
+              "url": "https://www.sba.gov/federal-contracting/contracting-assistance-programs/8a-business-development-program"
+            },
+            {
+              "name": "8(a) potential for success rule (13 CFR 124.107)",
+              "url": "https://www.ecfr.gov/current/title-13/chapter-I/part-124/subpart-A/subject-group-ECFR4ef1291a4a984ab/section-124.107"
+            },
+            {
+              "name": "SBA news release, June 11, 2026",
+              "url": "https://www.sba.gov/article/2026/06/11/sba-reforms-8a-business-development-program-end-racial-discrimination-federal-contracting"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "hubzone",
+          "term": "HUBZone",
+          "alt_name": null,
+          "short": "An SBA program for small businesses based in, and hiring from, underused areas.",
+          "long": "An SBA program for small businesses in historically underutilized business zones. Your main office must be in a HUBZone, and at least 35% of your employees must live in one. Certified firms can compete for HUBZone set-asides and get a 10% price evaluation preference in open competitions.",
+          "example": null,
+          "sources": [
+            {
+              "name": "SBA: HUBZone program",
+              "url": "https://www.sba.gov/federal-contracting/contracting-assistance-programs/hubzone-program"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "wosb",
+          "term": "WOSB and EDWOSB",
+          "alt_name": "Women-Owned Small Business",
+          "short": "An SBA program for small businesses owned and run by women.",
+          "long": "The SBA's program for small businesses at least 51% owned and controlled by women who are U.S. citizens. EDWOSB is the economically disadvantaged version, with limits on the owners' income and wealth. You need SBA certification to compete for these set-asides.",
+          "example": null,
+          "sources": [
+            {
+              "name": "SBA: Women-Owned Small Business program",
+              "url": "https://sba.gov/wosb"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "sdvosb",
+          "term": "SDVOSB (Service-Disabled Veteran-Owned Small Business)",
+          "alt_name": "Service-Disabled Veteran-Owned Small Business",
+          "short": "A small business owned and run by veterans with a service-connected disability, certified by the SBA.",
+          "long": "A small business at least 51% owned and controlled by one or more veterans the VA has rated as service-disabled. The SBA certifies these firms, and veteran-owned ones (VOSBs), through its Veteran Small Business Certification program, called VetCert.",
+          "example": null,
+          "sources": [
+            {
+              "name": "SBA: Veteran Small Business Certification",
+              "url": "https://www.sba.gov/sdvosb"
+            }
+          ],
+          "official_definition": true
+        }
+      ]
+    },
+    {
+      "id": "pricing",
+      "title": "Pricing, wages and bonds",
+      "terms": [
+        {
+          "id": "wage-determination",
+          "term": "Wage determination",
+          "alt_name": null,
+          "short": "The minimum wages and benefits the Labor Department sets for a service contract in a given area.",
+          "long": "The minimum hourly wages and fringe benefits the Department of Labor sets, by job and area, for service contracts covered by the Service Contract Act. That law covers most federal service contracts over $2,500 that are done mainly by service workers, such as cleaning crews. The wage determination is attached to the solicitation.",
+          "example": "Price your labor from the wage determination in the bid, not your usual rate. Fringe benefits are paid on top of the hourly wage.",
+          "sources": [
+            {
+              "name": "Department of Labor: Service Contract Act FAQ",
+              "url": "https://www.dol.gov/agencies/whd/government-contracts/service-contracts/faq"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "bid-bond",
+          "term": "Bid bond",
+          "alt_name": null,
+          "short": "A guarantee that you'll stand by your bid and sign the contract if you win.",
+          "long": "A guarantee, usually from a surety company, that you won't pull your bid during the acceptance period and that you'll sign the contract and provide any required bonds if you win. A performance bond then backs the work itself, and a payment bond backs payment to your workers and suppliers.",
+          "example": "Check the solicitation to see whether any bond is required before you price the work.",
+          "sources": [
+            {
+              "name": "FAR 28.001, bond definitions",
+              "url": "https://www.acquisition.gov/far/28.001"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "obligation",
+          "term": "Obligation (amount obligated)",
+          "alt_name": "Obligation",
+          "short": "Money the government has legally committed to pay on a contract.",
+          "long": "Money the government has legally committed to pay on a contract. USAspending.gov reports obligations, which can differ from what was finally spent.",
+          "example": "The paid edition of our <a href=\"https://buttondown.com/Autumn8Builds\">weekly digest</a> shows the amount obligated on earlier contracts, as a starting point for pricing.",
+          "sources": [
+            {
+              "name": "USAspending.gov data definitions",
+              "url": "https://www.usaspending.gov/data-dictionary"
+            }
+          ],
+          "official_definition": true
+        }
+      ]
+    },
+    {
+      "id": "contracts",
+      "title": "Contracts and after the award",
+      "terms": [
+        {
+          "id": "contracting-officer",
+          "term": "Contracting officer",
+          "alt_name": null,
+          "short": "The government employee who can sign, change and end contracts.",
+          "long": "The government employee with the authority to sign, change and end contracts. Questions about a bid go to the contact the solicitation names, often the contracting officer.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR Part 2 definitions (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-2"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "period-of-performance",
+          "term": "Period of performance",
+          "alt_name": null,
+          "short": "The dates a contract runs. Its potential end date counts option years the agency could still add.",
+          "long": "The dates a contract runs. USAspending.gov shows a current end date and a potential end date, which counts any options the agency could still use.",
+          "example": null,
+          "sources": [
+            {
+              "name": "USAspending.gov data definitions",
+              "url": "https://www.usaspending.gov/data-dictionary"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "option-year",
+          "term": "Option year",
+          "alt_name": null,
+          "short": "An extra year the government can choose to add to a contract without rebidding it.",
+          "long": "An extra year the government has the right to add to a contract without bidding it again. A service contract often has a base year and several option years, and the agency decides each time whether to use the next one.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR Part 2 definitions (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-2"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "incumbent",
+          "term": "Incumbent",
+          "alt_name": null,
+          "short": "The company doing the work under the current contract.",
+          "long": "The company doing the work under the current contract. When the work is bid again, the incumbent already knows the site and has the staff, so your bid needs a clear reason to pick you.",
+          "example": "USAspending.gov shows who holds a federal contract now and when it's set to end.",
+          "sources": [
+            {
+              "name": "USAspending.gov",
+              "url": "https://www.usaspending.gov/data-dictionary"
+            }
+          ],
+          "official_definition": false
+        },
+        {
+          "id": "recompete",
+          "term": "Recompete",
+          "alt_name": null,
+          "short": "When work already under contract is bid out again. An ending contract isn't always rebid.",
+          "long": "When work that's already under contract is bid out again, usually as the current contract nears its end. An ending contract isn't always rebid, but finding one early gives you time to prepare.",
+          "example": "Our <a href=\"https://buttondown.com/Autumn8Builds\">weekly digest</a> lists federal cleaning contracts that are ending soon.",
+          "sources": [],
+          "official_definition": false
+        },
+        {
+          "id": "idiq",
+          "term": "IDIQ (Indefinite Delivery, Indefinite Quantity)",
+          "alt_name": "Indefinite Delivery, Indefinite Quantity contract",
+          "short": "A contract with a minimum and maximum but no set amount, used through orders placed as needed.",
+          "long": "A contract with a minimum and a maximum but no set amount of work. The agency places task orders (for services) or delivery orders (for supplies) as needs come up, during a fixed period.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR Subpart 16.5, indefinite-delivery contracts",
+              "url": "https://www.acquisition.gov/far/subpart-16.5"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "bpa",
+          "term": "BPA (Blanket Purchase Agreement)",
+          "alt_name": "Blanket Purchase Agreement",
+          "short": "A simple, charge-account style setup for an agency's repeat purchases.",
+          "long": "A simpler way for an agency to buy supplies or services it needs again and again, set up like a charge account with agreed terms. The agency places orders under it when it needs them.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR 13.303-1, blanket purchase agreements",
+              "url": "https://www.acquisition.gov/far/13.303-1"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "gsa-schedule",
+          "term": "GSA Schedule (Multiple Award Schedule)",
+          "alt_name": "GSA Multiple Award Schedule",
+          "short": "GSA's long-term contracts that let government buyers order from approved companies.",
+          "long": "GSA's long-term, governmentwide contracts with commercial companies. Federal buyers, and in some cases state and local ones, can order from companies on the schedule. A schedule contract has a five-year base and three five-year options, so it can run up to 20 years.",
+          "example": null,
+          "sources": [
+            {
+              "name": "GSA: About the Multiple Award Schedule",
+              "url": "https://www.gsa.gov/buy-through-us/purchasing-programs/multiple-award-schedule/about-gsa-schedule"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "past-performance",
+          "term": "Past performance",
+          "alt_name": null,
+          "short": "How well you did on earlier contracts, government or private. No record is rated neutral.",
+          "long": "How well you did on earlier contracts. Agencies often weigh it when picking a winner. Work for state and local governments and private clients can count, and a business with no relevant record is rated neutrally, neither for nor against. Federal reviews of contractors are kept in a system called CPARS.",
+          "example": null,
+          "sources": [
+            {
+              "name": "FAR Part 2 definitions (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-2"
+            },
+            {
+              "name": "FAR Part 15 (FAR overhaul text)",
+              "url": "https://acquisition.gov/far-overhaul/far-part-deviation-guide/far-overhaul-part-15"
+            },
+            {
+              "name": "Department of Defense: CPARS",
+              "url": "https://www.acq.osd.mil/asda/dpc/ce/cap/cpars.html"
+            }
+          ],
+          "official_definition": true
+        },
+        {
+          "id": "far",
+          "term": "FAR (Federal Acquisition Regulation)",
+          "alt_name": "Federal Acquisition Regulation",
+          "short": "The Federal Acquisition Regulation, the main rulebook for federal buying.",
+          "long": "The main rulebook for how federal agencies buy. It's being rewritten under the \"Revolutionary FAR Overhaul\" ordered in April 2025, so section numbers in older guides may be out of date.",
+          "example": null,
+          "sources": [
+            {
+              "name": "acquisition.gov: FAR Overhaul",
+              "url": "https://www.acquisition.gov/far-overhaul"
+            }
+          ],
+          "official_definition": true
+        }
+      ]
+    }
+  ]
+}
