@@ -1,9 +1,10 @@
 /* (?) help buttons: tap or press to see a short definition from the glossary. */
-.tip{display:inline-block;box-sizing:border-box;width:16px;height:16px;margin:0 1px 0 3px;padding:0;border:1.5px solid var(--blue,#003B6F);border-radius:50%;background:transparent;color:var(--blue,#003B6F);font:700 10px/13px Inter,system-ui,sans-serif;text-align:center;text-decoration:none;vertical-align:middle;cursor:pointer;position:relative}
+.tip{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:16px;height:16px;margin:0 1px 0 3px;padding:0;border:1.5px solid var(--blue,#003B6F);border-radius:50%;background:transparent;color:var(--blue,#003B6F);font:700 10.5px/1 Inter,system-ui,sans-serif;text-decoration:none;vertical-align:2px;cursor:pointer;position:relative}
 .tip::after{content:"";position:absolute;inset:-14px}
+.tip-word{white-space:nowrap}
 .tip:hover,.tip[aria-expanded=true]{background:var(--blue,#003B6F);color:var(--cyan,#00FFFF)}
 .tip:focus-visible{outline:3px solid var(--cyan,#00FFFF);outline-offset:2px}
-.tip-pop{position:absolute;z-index:20;width:min(320px,calc(100vw - 24px));background:var(--white,#FBFCFD);color:var(--ink,#0B1F33);border:2px solid var(--blue,#003B6F);border-radius:12px;box-shadow:0 10px 30px rgba(0,38,74,.22);padding:14px 16px 12px;font-size:15px;line-height:1.5}
+.tip-pop{white-space:normal;position:absolute;z-index:20;width:min(320px,calc(100vw - 24px));background:var(--white,#FBFCFD);color:var(--ink,#0B1F33);border:2px solid var(--blue,#003B6F);border-radius:12px;box-shadow:0 10px 30px rgba(0,38,74,.22);padding:14px 16px 12px;font-size:15px;line-height:1.5}
 .tip-pop[hidden]{display:none}
 .tip-pop h4{margin:0 30px 4px 0;font:800 17px/1.25 "Inter Tight",Inter,sans-serif}
 .tip-pop p{margin:0 0 8px}
