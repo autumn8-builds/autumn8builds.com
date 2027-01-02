@@ -1,5 +1,5 @@
 /* (?) help buttons: tap or press to see a short definition from the glossary. */
-.tip{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:16px;height:16px;margin:0 1px 0 3px;padding:0;border:1.5px solid var(--blue,#003B6F);border-radius:50%;background:transparent;color:var(--blue,#003B6F);font:700 10.5px/1 Inter,system-ui,sans-serif;text-decoration:none;vertical-align:2px;cursor:pointer;position:relative}
+.tip{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;width:16px;height:16px;margin:-5px 1px -5px 3px;padding:0;border:1.5px solid var(--blue,#003B6F);border-radius:50%;background:transparent;color:var(--blue,#003B6F);font:700 10.5px/1 Inter,system-ui,sans-serif;text-decoration:none;vertical-align:2px;cursor:pointer;position:relative}
 .tip::after{content:"";position:absolute;inset:-14px}
 .tip-word{white-space:nowrap}
 .tip:hover,.tip[aria-expanded=true]{background:var(--blue,#003B6F);color:var(--cyan,#00FFFF)}
