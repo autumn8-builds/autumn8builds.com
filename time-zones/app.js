@@ -211,6 +211,10 @@ function drawUS(m) {
     const xy = proj(z.lab); if (!xy) continue;
     const p = parts(z.tz, m.ms), other = dayKey(p) !== dayKey(m.bp);
     const isBase = z.id === S.zone;
+    // a dark pill behind each label keeps it readable over state borders
+    const tw = Math.max(z.name.length * fs * 0.6, fmtTime(p).length * ft * 0.58) + 14;
+    const top = xy[1] - ft * 0.45 - fs - 3, bot = xy[1] + ft * 0.6 + (other ? fs + 7 : 6);
+    out += `<rect x="${(xy[0] - tw / 2).toFixed(1)}" y="${top.toFixed(1)}" width="${tw.toFixed(1)}" height="${(bot - top).toFixed(1)}" rx="8" fill="rgba(0,38,74,.72)" pointer-events="none"/>`;
     out += `<text x="${xy[0].toFixed(1)}" y="${(xy[1] - ft * 0.45).toFixed(1)}" text-anchor="middle" font-size="${fs}" font-weight="600" fill="${isBase ? '#00FFFF' : '#FBFCFD'}">${esc(z.name)}</text>`;
     out += `<text x="${xy[0].toFixed(1)}" y="${(xy[1] + ft * 0.6).toFixed(1)}" text-anchor="middle" font-size="${ft}" font-weight="700" font-family="Inter Tight,Inter,sans-serif" fill="${isBase ? '#00FFFF' : '#FBFCFD'}">${esc(fmtTime(p))}</text>`;
     if (other) out += `<text x="${xy[0].toFixed(1)}" y="${(xy[1] + ft * 0.6 + fs + 3).toFixed(1)}" text-anchor="middle" font-size="${fs - 1}" fill="#ffe27a">${esc(p.wd)}</text>`;
